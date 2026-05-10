@@ -4,7 +4,7 @@
 -- Chạy sau db.sql
 -- ============================================================
 
-USE OnlineExamDB;
+USE OnlineExamDBKT;
 GO
 
 SET NOCOUNT ON;       -- Tắt thông báo "X row(s) affected"

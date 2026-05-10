@@ -10,15 +10,15 @@ USE master;
 GO
 
 -- Tạo database nếu chưa tồn tại
-IF NOT EXISTS (SELECT name FROM sys.databases WHERE name = N'OnlineExamDB')
+IF NOT EXISTS (SELECT name FROM sys.databases WHERE name = N'OnlineExamDBKT')
 BEGIN
-    CREATE DATABASE OnlineExamDB
+    CREATE DATABASE OnlineExamDBKT
     COLLATE Vietnamese_CI_AS;
-    PRINT 'Database OnlineExamDB created.';
+    PRINT 'Database OnlineExamDBKT created.';
 END
 GO
 
-USE OnlineExamDB;
+USE OnlineExamDBKT;
 GO
 -- ============================================================
 -- XÓA BẢNG NẾU ĐÃ TỒN TẠI (theo thứ tự phụ thuộc ngược)
