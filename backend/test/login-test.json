@@ -1,0 +1,50 @@
+[
+  {
+    "test_id": "tc_login_admin_success",
+    "username": "admin",
+    "password": "Password@123",
+    "expected_code": 200
+  },
+  {
+    "test_id": "tc_login_teacher_success",
+    "username": "gv_nguyenvan",
+    "password": "Password@123",
+    "expected_code": 200
+  },
+  {
+    "test_id": "tc_login_student_success",
+    "username": "sv_001",
+    "password": "Password@123",
+    "expected_code": 200
+  },
+  {
+    "test_id": "tc_login_wrong_password",
+    "username": "gv_nguyenvan",
+    "password": "mat_khau_sai",
+    "expected_code": 401
+  },
+  {
+    "test_id": "tc_login_user_not_exist",  
+    "username": "nguoilaoi_123",
+    "password": "123",
+    "expected_code": 401
+  },
+  {
+    "test_id": "tc_login_missing_password",
+    "username": "gv_nguyenvan",
+    "password": "",
+    "expected_code": 400
+  },
+  {
+    "test_id": "tc_login_missing_username",
+    "username": "",
+    "password": "Password@123",
+    "expected_code": 400
+  },
+  {
+    "test_id": "tc_login_missing_both",
+    "username": "",
+    "password": "", 
+    "expected_code": 400
+  }
+]

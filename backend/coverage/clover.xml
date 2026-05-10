@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1774314938467" clover="3.2.0">
+  <project timestamp="1774314938468" name="All files">
+    <metrics statements="27" coveredstatements="27" conditionals="26" coveredconditionals="21" methods="8" coveredmethods="8" elements="61" coveredelements="56" complexity="0" loc="27" ncloc="27" packages="1" files="3" classes="3"/>
+    <file name="ExamStatisticsService.js" path="C:\Kiem_thu_vibecoding\online-exam-system\backend\src\services\ExamStatisticsService.js">
+      <metrics statements="5" coveredstatements="5" conditionals="2" coveredconditionals="2" methods="3" coveredmethods="3"/>
+      <line num="3" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="6" count="3" type="stmt"/>
+      <line num="7" count="3" type="stmt"/>
+      <line num="9" count="2" type="stmt"/>
+      <line num="17" count="1" type="stmt"/>
+    </file>
+    <file name="GradeService.js" path="C:\Kiem_thu_vibecoding\online-exam-system\backend\src\services\GradeService.js">
+      <metrics statements="8" coveredstatements="8" conditionals="12" coveredconditionals="7" methods="3" coveredmethods="3"/>
+      <line num="5" count="2" type="cond" truecount="3" falsecount="1"/>
+      <line num="6" count="2" type="stmt"/>
+      <line num="7" count="2" type="stmt"/>
+      <line num="8" count="2" type="cond" truecount="1" falsecount="1"/>
+      <line num="11" count="2" type="stmt"/>
+      <line num="16" count="1" type="cond" truecount="2" falsecount="2"/>
+      <line num="17" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="20" count="1" type="stmt"/>
+    </file>
+    <file name="questionParserService.js" path="C:\Kiem_thu_vibecoding\online-exam-system\backend\src\services\questionParserService.js">
+      <metrics statements="14" coveredstatements="14" conditionals="12" coveredconditionals="12" methods="2" coveredmethods="2"/>
+      <line num="3" count="1" type="stmt"/>
+      <line num="5" count="5" type="cond" truecount="4" falsecount="0"/>
+      <line num="6" count="1" type="stmt"/>
+      <line num="8" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="9" count="1" type="stmt"/>
+      <line num="12" count="3" type="stmt"/>
+      <line num="13" count="3" type="cond" truecount="4" falsecount="0"/>
+      <line num="14" count="2" type="stmt"/>
+      <line num="16" count="1" type="stmt"/>
+      <line num="18" count="3" type="stmt"/>
+      <line num="22" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="23" count="1" type="stmt"/>
+      <line num="25" count="1" type="stmt"/>
+      <line num="29" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
